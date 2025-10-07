@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dotnet-crud-api", "dotnet-crud-api.csproj", "{DAEFA53C-D2DC-4D2E-861A-80BCBBFC283F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DAEFA53C-D2DC-4D2E-861A-80BCBBFC283F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAEFA53C-D2DC-4D2E-861A-80BCBBFC283F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAEFA53C-D2DC-4D2E-861A-80BCBBFC283F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DAEFA53C-D2DC-4D2E-861A-80BCBBFC283F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {58E61A77-80F4-4108-A625-D893D5838919}
+	EndGlobalSection
+EndGlobal
